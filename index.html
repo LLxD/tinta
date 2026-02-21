@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>tinta themes demo</title>
+  <link rel="stylesheet" href="styles/tinta.css">
+  <link rel="stylesheet" href="styles/extras.css">
+  <!-- Google Fonts for theme-specific typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code:wght@400;600&family=Poppins:wght@400;500;600;700&family=Space+Grotesk:wght@400;600;700&family=Outfit:wght@400;500;600;700&family=Raleway:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&family=Atkinson+Hyperlegible:wght@400;700&family=Crimson+Text:wght@400;600&display=swap" rel="stylesheet">
+  <!-- theme files are dynamically loaded by JS -->
+</head>
+<body>
+  <header>
+    <div>
+      <h1><a href="index.html">tinta</a></h1>
+      <p>A minimalist, classless CSS collection</p>
+    </div>
+    
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html" style="background-color: var(--primary); color: var(--primary-foreground);">Home</a></li>
+        <li><a href="examples/forms.html">Forms</a></li>
+        <li><a href="examples/utils.html">Utils</a></li>
+        <li><a href="examples/animations.html">Animations</a></li>
+      </ul>
+    </nav>
+
+    <div class="controls">
+      <div class="control-group">
+        <label for="theme-select">Theme</label>
+        <select id="theme-select">
+          <option value="default">Default (Zinc)</option>
+          <option value="ocean">Ocean (Blue)</option>
+          <option value="mint">Mint (Green)</option>
+          <option value="nord">Nord (Frost)</option>
+          <option value="sunset">Sunset (Orange)</option>
+          <option value="cyberpunk">Cyberpunk (Yellow)</option>
+          <option value="catppuccin">Catppuccin (Mocha)</option>
+          <option value="lavender">Lavender (Purple)</option>
+          <option value="dark">Dark (Modern)</option>
+        </select>
+      </div>
+      <div class="control-group">
+        <label for="font-select">Font</label>
+        <select id="font-select">
+          <option value="default">System Sans</option>
+          <option value="inter">Inter</option>
+          <option value="fira">Fira Code</option>
+          <option value="poppins">Poppins</option>
+          <option value="space">Space Grotesk</option>
+          <option value="outfit">Outfit</option>
+          <option value="raleway">Raleway</option>
+          <option value="ibm">IBM Plex Mono</option>
+          <option value="atkinson">Atkinson Hyperlegible</option>
+          <option value="crimson">Crimson Text</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main class="animate animate-up">
+    <p>Use the drop‑downs above to switch between available themes and fonts.</p>
+
+    <section id="content">
+      <!-- Typography -->
+      <h2>Typography</h2>
+      <h3>Heading Level 3</h3>
+      <h4>Heading Level 4</h4>
+      <h5>Heading Level 5</h5>
+      <h6>Heading Level 6</h6>
+      <p>This is a paragraph with <strong>bold text</strong>, <em>italic text</em>, <mark>highlighted text</mark>, <code>inline code</code>, <small>small text</small>, and <u>underlined text</u>.</p>
+      <p>You can also use <sub>subscripts</sub> and <sup>superscripts</sup> for scientific notation.</p>
+
+      <!-- Text Content -->
+      <blockquote>
+        "Design is not just what it looks like and feels like. Design is how it works." — Steve Jobs
+      </blockquote>
+
+      <!-- Code Block -->
+      <h3>Code Block</h3>
+      <pre><code>function greet(name) {
+  console.log(`Hello, ${name}!`);
+  return true;
+}</code></pre>
+
+      <!-- Lists -->
+      <h3>Lists</h3>
+      <h4>Unordered List</h4>
+      <ul>
+        <li>First item</li>
+        <li>Second item with <a href="#">a link</a></li>
+        <li>Third item</li>
+      </ul>
+
+      <h4>Ordered List</h4>
+      <ol>
+        <li>First step</li>
+        <li>Second step</li>
+        <li>Third step</li>
+      </ol>
+
+      <h4>Definition List</h4>
+      <dl>
+        <dt>HTML</dt>
+        <dd>HyperText Markup Language</dd>
+        <dt>CSS</dt>
+        <dd>Cascading Style Sheets</dd>
+        <dt>JS</dt>
+        <dd>JavaScript</dd>
+      </dl>
+
+      <!-- Separators -->
+      <hr>
+
+      <!-- Forms & Inputs -->
+      <h3>Form Elements</h3>
+      
+      <fieldset>
+        <legend>Text Inputs</legend>
+        <div>
+          <label for="text-input">Text Input:</label>
+          <input id="text-input" type="text" placeholder="Enter text...">
+        </div>
+        <div>
+          <label for="email-input">Email:</label>
+          <input id="email-input" type="email" placeholder="you@example.com">
+        </div>
+        <div>
+          <label for="password-input">Password:</label>
+          <input id="password-input" type="password" placeholder="••••••••">
+        </div>
+        <div>
+          <label for="search-input">Search:</label>
+          <input id="search-input" type="search" placeholder="Search...">
+        </div>
+        <div>
+          <label for="number-input">Number:</label>
+          <input id="number-input" type="number" placeholder="0" min="0" max="100">
+        </div>
+        <div>
+          <label for="file-input">File Upload:</label>
+          <input id="file-input" type="file">
+        </div>
+        <div>
+          <label for="readonly-input">Read-only:</label>
+          <input id="readonly-input" type="text" value="Cannot edit" readonly>
+        </div>
+        <div>
+          <label for="disabled-input">Disabled:</label>
+          <input id="disabled-input" type="text" value="Disabled" disabled>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Textarea & Select</legend>
+        <div>
+          <label for="textarea">Textarea:</label>
+          <textarea id="textarea" placeholder="Enter multiple lines of text..."></textarea>
+        </div>
+        <div>
+          <label for="select">Dropdown Select:</label>
+          <select id="select">
+            <option>Choose an option...</option>
+            <option>Option 1</option>
+            <option>Option 2</option>
+            <option>Option 3</option>
+          </select>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Checkboxes</legend>
+        <div>
+          <input id="checkbox-1" type="checkbox">
+          <label for="checkbox-1">Checkbox option 1</label>
+        </div>
+        <div>
+          <input id="checkbox-2" type="checkbox" checked>
+          <label for="checkbox-2">Checkbox option 2 (checked)</label>
+        </div>
+        <div>
+          <input id="checkbox-3" type="checkbox" disabled>
+          <label for="checkbox-3">Checkbox option 3 (disabled)</label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Radio Buttons</legend>
+        <div>
+          <input id="radio-1" type="radio" name="radio-group">
+          <label for="radio-1">Option A</label>
+        </div>
+        <div>
+          <input id="radio-2" type="radio" name="radio-group" checked>
+          <label for="radio-2">Option B (selected)</label>
+        </div>
+        <div>
+          <input id="radio-3" type="radio" name="radio-group" disabled>
+          <label for="radio-3">Option C (disabled)</label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Buttons</legend>
+        <button>Default Button</button>
+        <button type="submit">Submit Button</button>
+        <button type="reset">Reset Button</button>
+        <button type="button" disabled>Disabled Button</button>
+      </fieldset>
+
+      <!-- Table -->
+      <h3>Table</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Header 1</th>
+            <th>Header 2</th>
+            <th>Header 3</th>
+            <th>Header 4</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Cell 1</td>
+            <td>Cell 2</td>
+            <td>Cell 3</td>
+            <td>Cell 4</td>
+          </tr>
+          <tr>
+            <td>Row 2, Cell 1</td>
+            <td>Row 2, Cell 2</td>
+            <td>Row 2, Cell 3</td>
+            <td>Row 2, Cell 4</td>
+          </tr>
+          <tr>
+            <td>Row 3, Cell 1</td>
+            <td>Row 3, Cell 2</td>
+            <td>Row 3, Cell 3</td>
+            <td>Row 3, Cell 4</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- Links -->
+      <h3>Links</h3>
+      <p>
+        <a href="#">Regular link</a>,
+        <a href="#">visited link</a>,
+        <a href="#">hover over me</a>
+      </p>
+
+      <!-- Horizontal Rule -->
+      <hr>
+
+      <p><small>End of demo section</small></p>
+    </section>
+  </main>
+
+  <script>
+    // dynamically load theme stylesheet instead of using JS imports,
+    // which are not needed for a simple demo page and won't work in
+    // GitHub Pages.
+    const themeLink = document.createElement('link');
+    themeLink.rel = 'stylesheet';
+    themeLink.disabled = true; // default theme uses only tinta.css
+    document.head.appendChild(themeLink);
+
+    const themeSelect = document.getElementById('theme-select');
+    const fontSelect = document.getElementById('font-select');
+    
+    // Read from localStorage, default to 'default' if not set
+    const savedTheme = localStorage.getItem('tinta-theme') || 'default';
+    const savedFont = localStorage.getItem('tinta-font') || 'default';
+    themeSelect.value = savedTheme;
+    fontSelect.value = savedFont;
+    
+    // Apply theme and font on load
+    applyTheme(savedTheme);
+    applyFont(savedFont)
+    
+    function applyTheme(theme) {
+      const themeClasses = ['dark', 'ocean', 'mint', 'nord', 'sunset', 'cyberpunk', 'catppuccin', 'lavender', 'light'];
+      document.documentElement.classList.remove(...themeClasses);
+      
+      if (theme === 'default') {
+        // Add .light class to prevent system dark mode from overriding
+        document.documentElement.classList.add('light');
+        themeLink.disabled = true;
+        themeLink.href = '';
+      } else if (theme === 'mint' || theme === 'lavender') {
+        // Light themes - add .light class to prevent dark mode media query
+        document.documentElement.classList.add(theme, 'light');
+        themeLink.disabled = false;
+        themeLink.href = `styles/themes/${theme}.css`;
+      } else {
+        // Dark themes
+        document.documentElement.classList.add(theme);
+        themeLink.disabled = false;
+        themeLink.href = `styles/themes/${theme}.css`;
+      }
+      
+      localStorage.setItem('tinta-theme', theme);
+    }
+    
+    function applyFont(font) {
+      const fontClasses = ['font-inter', 'font-fira', 'font-poppins', 'font-space', 'font-outfit', 'font-raleway', 'font-ibm', 'font-atkinson', 'font-crimson'];
+      document.documentElement.classList.remove(...fontClasses);
+      if (font !== 'default') {
+        document.documentElement.classList.add(`font-${font}`);
+      }
+      localStorage.setItem('tinta-font', font);
+    }
+    
+    themeSelect.addEventListener('change', () => {
+      applyTheme(themeSelect.value);
+    });
+    
+    fontSelect.addEventListener('change', () => {
+      applyFont(fontSelect.value);
+    });
+  </script>
+</body>
+</html>

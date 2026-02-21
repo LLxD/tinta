@@ -1,0 +1,98 @@
+/* UI Components and Demo Helpers */
+
+/* Layout & Main Navigation */
+header {
+  background-color: var(--card);
+  border-bottom: 1px solid var(--border);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+header h1 {
+  margin: 0;
+}
+
+header h1 a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-links a {
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius);
+  text-decoration: none;
+  transition: background-color 0.2s;
+}
+
+.nav-links a:hover {
+  background-color: var(--secondary);
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 2rem;
+}
+
+section > h3 {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+section > h4 {
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+/* Demo Controls (Theme/Font Switchers) */
+.controls {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+/* Demo Boxes & Specific Helpers */
+.demo-box {
+  background-color: var(--secondary);
+  color: var(--secondary-foreground);
+  padding: 1rem;
+  border-radius: var(--radius);
+  text-align: center;
+}
+
+/* Button group */
+.button-group {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.demo-grid-item {
+  background-color: var(--accent);
+  color: var(--accent-foreground);
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

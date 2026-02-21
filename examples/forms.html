@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Forms — tinta demo</title>
+  <link rel="stylesheet" href="../styles/tinta.css">
+  <link rel="stylesheet" href="../styles/extras.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code:wght@400;600&family=Poppins:wght@400;500;600;700&family=Space+Grotesk:wght@400;600;700&family=Outfit:wght@400;500;600;700&family=Raleway:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&family=Atkinson+Hyperlegible:wght@400;700&family=Crimson+Text:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div>
+      <h1><a href="../index.html">tinta forms</a></h1>
+      <p>Showcase of <code>forms.css</code> layouts</p>
+    </div>
+    
+    <nav>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="forms.html" style="background-color: var(--primary); color: var(--primary-foreground);">Forms</a></li>
+        <li><a href="utils.html">Utils</a></li>
+        <li><a href="animations.html">Animations</a></li>
+      </ul>
+    </nav>
+
+    <div class="controls">
+      <div class="control-group">
+        <label for="theme-select">Theme</label>
+        <select id="theme-select">
+          <option value="default">Default (Zinc)</option>
+          <option value="ocean">Ocean (Blue)</option>
+          <option value="mint">Mint (Green)</option>
+          <option value="nord">Nord (Frost)</option>
+          <option value="sunset">Sunset (Orange)</option>
+          <option value="cyberpunk">Cyberpunk (Yellow)</option>
+          <option value="catppuccin">Catppuccin (Mocha)</option>
+          <option value="lavender">Lavender (Purple)</option>
+          <option value="dark">Dark (Modern)</option>
+        </select>
+      </div>
+      <div class="control-group">
+        <label for="font-select">Font</label>
+        <select id="font-select">
+          <option value="default">System Sans</option>
+          <option value="inter">Inter</option>
+          <option value="fira">Fira Code</option>
+          <option value="poppins">Poppins</option>
+          <option value="space">Space Grotesk</option>
+          <option value="outfit">Outfit</option>
+          <option value="raleway">Raleway</option>
+          <option value="ibm">IBM Plex Mono</option>
+          <option value="atkinson">Atkinson Hyperlegible</option>
+          <option value="crimson">Crimson Text</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main class="container-md">
+    <div class="form-card">
+      <h2>Contact Form</h2>
+      <form>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="first-name" class="required">First Name</label>
+            <input type="text" id="first-name" placeholder="John" required>
+          </div>
+          <div class="form-group">
+            <label for="last-name" class="required">Last Name</label>
+            <input type="text" id="last-name" placeholder="Doe" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="email" class="required">Email</label>
+          <input type="email" id="email" placeholder="john@example.com" required>
+          <p class="help-text">We'll never share your email with anyone else.</p>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" placeholder="+1 (555) 123-4567">
+          </div>
+          <div class="form-group">
+            <label for="subject" class="required">Subject</label>
+            <select id="subject" required>
+              <option value="">Select a subject...</option>
+              <option value="inquiry">General Inquiry</option>
+              <option value="support">Technical Support</option>
+              <option value="sales">Sales</option>
+              <option value="feedback">Feedback</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="message" class="required">Message</label>
+          <textarea id="message" placeholder="Your message here..." required></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn-primary">Send Message</button>
+          <button type="reset" class="btn-secondary">Clear</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="form-card">
+      <h2>User Settings</h2>
+      <form>
+        <fieldset>
+          <legend style="font-weight: 600; margin-bottom: 1rem;">Notification Preferences</legend>
+          <div class="checkbox-group">
+            <div class="checkbox-item">
+              <input type="checkbox" id="notify-email" checked>
+              <label for="notify-email" style="margin: 0; font-weight: normal;">Email notifications</label>
+            </div>
+            <div class="checkbox-item">
+              <input type="checkbox" id="notify-sms" checked>
+              <label for="notify-sms" style="margin: 0; font-weight: normal;">SMS notifications</label>
+            </div>
+            <div class="checkbox-item">
+              <input type="checkbox" id="notify-push">
+              <label for="notify-push" style="margin: 0; font-weight: normal;">Push notifications</label>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend style="font-weight: 600; margin-bottom: 1rem;">Privacy Level</legend>
+          <div class="radio-group">
+            <div class="radio-item">
+              <input type="radio" id="privacy-private" name="privacy" value="private" checked>
+              <label for="privacy-private" style="margin: 0; font-weight: normal;">Private</label>
+            </div>
+            <div class="radio-item">
+              <input type="radio" id="privacy-friends" name="privacy" value="friends">
+              <label for="privacy-friends" style="margin: 0; font-weight: normal;">Friends only</label>
+            </div>
+            <div class="radio-item">
+              <input type="radio" id="privacy-public" name="privacy" value="public">
+              <label for="privacy-public" style="margin: 0; font-weight: normal;">Public</label>
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="form-actions">
+          <button type="submit" class="btn-primary">Save Settings</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="form-card">
+      <h2>Product Registration</h2>
+      <form>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="product" class="required">Product</label>
+            <select id="product" required>
+              <option value="">Select product...</option>
+              <option value="pro">Pro Edition</option>
+              <option value="enterprise">Enterprise</option>
+              <option value="starter">Starter</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="license" class="required">License Key</label>
+            <input type="text" id="license" placeholder="XXXX-XXXX-XXXX-XXXX" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="purchase-date" class="required">Purchase Date</label>
+            <input type="date" id="purchase-date" required>
+          </div>
+          <div class="form-group">
+            <label for="seats">Number of Seats</label>
+            <input type="number" id="seats" min="1" max="1000" value="1">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="company">Company Name</label>
+          <input type="text" id="company" placeholder="Your company">
+        </div>
+
+        <div class="checkbox-item">
+          <input type="checkbox" id="agree" required>
+          <label for="agree" style="font-weight: normal;">I agree to the terms and conditions</label>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn-primary">Register Product</button>
+          <button type="reset" class="btn-secondary">Reset</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="form-card">
+      <h2>Login</h2>
+      <form>
+        <fieldset>
+          <div>
+            <label for="login-email">Email</label>
+            <input type="email" id="login-email" placeholder="you@example.com" required>
+          </div>
+
+          <div>
+            <label for="login-password">Password</label>
+            <input type="password" id="login-password" placeholder="••••••••" required>
+          </div>
+
+          <div>
+            <label for="login-remember">
+              <input type="checkbox" id="login-remember">
+              Remember me
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="form-actions">
+          <button type="submit" class="btn-primary">Sign In</button>
+        </div>
+      </form>
+
+      <p style="text-align: center; margin-top: 1rem;">
+        Don't have an account? <a href="#">Sign up</a>
+      </p>
+    </div>
+  </main>
+
+  <script>
+    const themeLink = document.createElement('link');
+    themeLink.rel = 'stylesheet';
+    themeLink.disabled = true;
+    document.head.appendChild(themeLink);
+
+    const themeSelect = document.getElementById('theme-select');
+    const fontSelect = document.getElementById('font-select');
+    
+    const savedTheme = localStorage.getItem('tinta-theme') || 'default';
+    const savedFont = localStorage.getItem('tinta-font') || 'default';
+    themeSelect.value = savedTheme;
+    fontSelect.value = savedFont;
+    
+    applyTheme(savedTheme);
+    applyFont(savedFont)
+    
+    function applyTheme(theme) {
+      const themeClasses = ['dark', 'ocean', 'mint', 'nord', 'sunset', 'cyberpunk', 'catppuccin', 'lavender', 'light'];
+      document.documentElement.classList.remove(...themeClasses);
+      
+      if (theme === 'default') {
+        document.documentElement.classList.add('light');
+        themeLink.disabled = true;
+        themeLink.href = '';
+      } else if (theme === 'mint' || theme === 'lavender') {
+        document.documentElement.classList.add(theme, 'light');
+        themeLink.disabled = false;
+        themeLink.href = `../styles/themes/${theme}.css`;
+      } else {
+        document.documentElement.classList.add(theme);
+        themeLink.disabled = false;
+        themeLink.href = `../styles/themes/${theme}.css`;
+      }
+      
+      localStorage.setItem('tinta-theme', theme);
+    }
+    
+    function applyFont(font) {
+      const fontClasses = ['font-inter', 'font-fira', 'font-poppins', 'font-space', 'font-outfit', 'font-raleway', 'font-ibm', 'font-atkinson', 'font-crimson'];
+      document.documentElement.classList.remove(...fontClasses);
+      if (font !== 'default') {
+        document.documentElement.classList.add(`font-${font}`);
+      }
+      localStorage.setItem('tinta-font', font);
+    }
+    
+    themeSelect.addEventListener('change', () => {
+      applyTheme(themeSelect.value);
+    });
+    
+    fontSelect.addEventListener('change', () => {
+      applyFont(fontSelect.value);
+    });
+  </script>
+</body>
+</html>

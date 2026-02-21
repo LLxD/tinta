@@ -1,0 +1,36 @@
+/* Nord theme — Arctic, north-bluish color palette
+   Modern take on the popular Nord color scheme with cool, calm aesthetics.
+*/
+
+:root.nord {
+  --background: rgb(46 52 64);
+  --foreground: rgb(236 239 244);
+  --card: rgb(59 66 82);
+  --card-foreground: rgb(236 239 244);
+  --popover: rgb(59 66 82);
+  --popover-foreground: rgb(236 239 244);
+  --primary: rgb(143 188 187);
+  --primary-foreground: rgb(46 52 64);
+  --secondary: rgb(81 108 140);
+  --secondary-foreground: rgb(236 239 244);
+  --muted: rgb(76 86 106);
+  --muted-foreground: rgb(191 197 210);
+  --accent: rgb(191 97 106);
+  --accent-foreground: rgb(236 239 244);
+  --destructive: rgb(191 97 106);
+  --border: rgb(76 86 106);
+  --input: rgb(67 76 94);
+  --ring: rgb(143 188 187);
+  --chart-1: rgb(143 188 187);
+  --chart-2: rgb(136 192 208);
+  --chart-3: rgb(191 97 106);
+  --chart-4: rgb(191 164 109);
+  --chart-5: rgb(163 190 140);
+  --sidebar: rgb(59 66 82);
+  --sidebar-foreground: rgb(236 239 244);
+  --sidebar-primary: rgb(143 188 187);
+  --sidebar-primary-foreground: rgb(46 52 64);
+  --sidebar-accent: rgb(81 108 140);
+  --sidebar-accent-foreground: rgb(236 239 244);
+  --sidebar-border: rgb(76 86 106);
+}

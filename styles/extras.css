@@ -1,0 +1,16 @@
+/**
+ * extras.css — a collection of utility, component, and layout classes.
+ *
+ * Includes:
+ * - utils.css: core utility classes
+ * - typography.css: font and typography utilities
+ * - components.css: UI components and layout helpers
+ * - forms.css: form layout and button variants
+ * - animations.css: modern, subtle animations
+ */
+
+@import url("utils.css");
+@import url("typography.css");
+@import url("components.css");
+@import url("forms.css");
+@import url("animations.css");

@@ -1,0 +1,36 @@
+/* Cyberpunk theme — Bold, futuristic, and electric
+   High-contrast neon colors inspired by cyberpunk aesthetics with dark background.
+*/
+
+:root.cyberpunk {
+  --background: rgb(13 0 26);
+  --foreground: rgb(240 244 255);
+  --card: rgb(20 5 40);
+  --card-foreground: rgb(240 244 255);
+  --popover: rgb(20 5 40);
+  --popover-foreground: rgb(240 244 255);
+  --primary: rgb(0 255 200);
+  --primary-foreground: rgb(13 0 26);
+  --secondary: rgb(255 0 150);
+  --secondary-foreground: rgb(240 244 255);
+  --muted: rgb(88 38 128);
+  --muted-foreground: rgb(180 150 200);
+  --accent: rgb(0 255 255);
+  --accent-foreground: rgb(13 0 26);
+  --destructive: rgb(255 0 100);
+  --border: rgb(88 38 128);
+  --input: rgb(30 10 50);
+  --ring: rgb(0 255 200);
+  --chart-1: rgb(0 255 200);
+  --chart-2: rgb(0 255 255);
+  --chart-3: rgb(255 0 150);
+  --chart-4: rgb(238 0 153);
+  --chart-5: rgb(255 0 100);
+  --sidebar: rgb(20 5 40);
+  --sidebar-foreground: rgb(240 244 255);
+  --sidebar-primary: rgb(0 255 200);
+  --sidebar-primary-foreground: rgb(13 0 26);
+  --sidebar-accent: rgb(255 0 150);
+  --sidebar-accent-foreground: rgb(240 244 255);
+  --sidebar-border: rgb(88 38 128);
+}

@@ -1,0 +1,13 @@
+/* Dark theme overrides for tinta.css
+   Add this class to <html> or <body> to apply:
+
+   <link rel="stylesheet" href="tinta.css">
+   <link rel="stylesheet" href="themes/dark.css">
+   <script>document.documentElement.classList.toggle('dark');</script>
+*/
+
+:root.dark {
+  /* example colors (match those in tinta.css) */
+  --background: rgb(10 10 10);
+  --foreground: rgb(250 250 250);
+}

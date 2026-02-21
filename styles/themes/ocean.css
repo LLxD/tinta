@@ -1,0 +1,9 @@
+/* Ocean theme with improved contrast */
+
+:root.ocean {
+  --background: #0d1b2a;
+  --foreground: #e0f2f7;
+  --primary: #00a9ce;
+  --secondary: #005f7f;
+  --border: #1a4d5e;
+}

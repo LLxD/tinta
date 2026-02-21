@@ -1,0 +1,36 @@
+/* Lavender theme — Soft, elegant, and dreamy
+   Sophisticated light theme with lavender, soft purples, and cool tones.
+*/
+
+:root.lavender {
+  --background: rgb(250 248 255);
+  --foreground: rgb(55 40 80);
+  --card: rgb(245 240 255);
+  --card-foreground: rgb(55 40 80);
+  --popover: rgb(245 240 255);
+  --popover-foreground: rgb(55 40 80);
+  --primary: rgb(147 112 219);
+  --primary-foreground: rgb(250 248 255);
+  --secondary: rgb(168 85 247);
+  --secondary-foreground: rgb(250 248 255);
+  --muted: rgb(228 215 245);
+  --muted-foreground: rgb(108 85 140);
+  --accent: rgb(192 132 250);
+  --accent-foreground: rgb(55 40 80);
+  --destructive: rgb(239 68 68);
+  --border: rgb(221 205 240);
+  --input: rgb(221 205 240);
+  --ring: rgb(147 112 219);
+  --chart-1: rgb(147 112 219);
+  --chart-2: rgb(168 85 247);
+  --chart-3: rgb(192 132 250);
+  --chart-4: rgb(217 70 239);
+  --chart-5: rgb(190 24 93);
+  --sidebar: rgb(245 240 255);
+  --sidebar-foreground: rgb(55 40 80);
+  --sidebar-primary: rgb(147 112 219);
+  --sidebar-primary-foreground: rgb(250 248 255);
+  --sidebar-accent: rgb(168 85 247);
+  --sidebar-accent-foreground: rgb(250 248 255);
+  --sidebar-border: rgb(221 205 240);
+}

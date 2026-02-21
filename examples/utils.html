@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>tinta utils demo</title>
+  <link rel="stylesheet" href="../styles/tinta.css">
+  <link rel="stylesheet" href="../styles/extras.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code:wght@400;600&family=Poppins:wght@400;500;600;700&family=Space+Grotesk:wght@400;600;700&family=Outfit:wght@400;500;600;700&family=Raleway:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&family=Atkinson+Hyperlegible:wght@400;700&family=Crimson+Text:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body class="light">
+  <header>
+    <div>
+      <h1><a href="../index.html">tinta utils</a></h1>
+      <p>Showcase of <code>utils.css</code> classes</p>
+    </div>
+    
+    <nav>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="forms.html">Forms</a></li>
+        <li><a href="utils.html" style="background-color: var(--primary); color: var(--primary-foreground);">Utils</a></li>
+        <li><a href="animations.html">Animations</a></li>
+      </ul>
+    </nav>
+
+    <div class="controls">
+      <div class="control-group">
+        <label for="theme-select">Theme</label>
+        <select id="theme-select">
+          <option value="default">Default (Zinc)</option>
+          <option value="ocean">Ocean (Blue)</option>
+          <option value="mint">Mint (Green)</option>
+          <option value="nord">Nord (Frost)</option>
+          <option value="sunset">Sunset (Orange)</option>
+          <option value="cyberpunk">Cyberpunk (Yellow)</option>
+          <option value="catppuccin">Catppuccin (Mocha)</option>
+          <option value="lavender">Lavender (Purple)</option>
+          <option value="dark">Dark (Modern)</option>
+        </select>
+      </div>
+      <div class="control-group">
+        <label for="font-select">Font</label>
+        <select id="font-select">
+          <option value="default">System Sans</option>
+          <option value="inter">Inter</option>
+          <option value="fira">Fira Code</option>
+          <option value="poppins">Poppins</option>
+          <option value="space">Space Grotesk</option>
+          <option value="outfit">Outfit</option>
+          <option value="raleway">Raleway</option>
+          <option value="ibm">IBM Plex Mono</option>
+          <option value="atkinson">Atkinson Hyperlegible</option>
+          <option value="crimson">Crimson Text</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Containers -->
+    <section>
+      <h2>Containers</h2>
+      <div class="container border p-4 mb-4">
+        <code>.container</code> (max-width: 1200px)
+      </div>
+      <div class="container-sm border p-4 mb-4">
+        <code>.container-sm</code> (max-width: 640px)
+      </div>
+      <div class="container-lg border p-4">
+        <code>.container-lg</code> (max-width: 1400px)
+      </div>
+    </section>
+
+    <!-- Cards -->
+    <section>
+      <h2>Cards</h2>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title">Default Card</h3>
+            <p class="card-description">Using <code>.card</code></p>
+          </div>
+          <div class="card-content">
+            This is the main content area of a standard card pattern.
+          </div>
+          <div class="card-footer">
+            Card Footer
+          </div>
+        </div>
+
+        <div class="card-sm">
+          <div class="card-header">
+            <h3 class="card-title">Small Card</h3>
+            <p class="card-description">Using <code>.card-sm</code></p>
+          </div>
+          <div class="card-content">
+            Smaller padding for tighter layouts.
+          </div>
+        </div>
+
+        <div class="card-lg">
+          <div class="card-header">
+            <h3 class="card-title">Large Card</h3>
+            <p class="card-description">Using <code>.card-lg</code></p>
+          </div>
+          <div class="card-content">
+            More generous padding for featured content.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Grids -->
+    <section>
+      <h2>Grids</h2>
+      <p><code>.grid-2</code></p>
+      <div class="grid-2 mb-6">
+        <div class="demo-grid-item">1</div>
+        <div class="demo-grid-item">2</div>
+      </div>
+
+      <p><code>.grid-3</code></p>
+      <div class="grid-3 mb-6">
+        <div class="demo-grid-item">1</div>
+        <div class="demo-grid-item">2</div>
+        <div class="demo-grid-item">3</div>
+      </div>
+
+      <p><code>.grid-4</code></p>
+      <div class="grid-4">
+        <div class="demo-grid-item">1</div>
+        <div class="demo-grid-item">2</div>
+        <div class="demo-grid-item">3</div>
+        <div class="demo-grid-item">4</div>
+      </div>
+    </section>
+
+    <!-- Flexbox -->
+    <section>
+      <h2>Flexbox</h2>
+      <div class="flex-col mb-6">
+        <p><code>.flex-col</code></p>
+        <div class="demo-box">Item 1</div>
+        <div class="demo-box">Item 2</div>
+        <div class="demo-box">Item 3</div>
+      </div>
+
+      <div class="flex-between border p-4 mb-6">
+        <span><code>.flex-between</code></span>
+        <button>Right Action</button>
+      </div>
+
+      <div class="flex-center border p-4 mb-6">
+        <span><code>.flex-center</code></span>
+        <button>Centered</button>
+      </div>
+
+      <div class="flex-end border p-4">
+        <span><code>.flex-end</code></span>
+        <button>End Action</button>
+      </div>
+    </section>
+
+    <!-- Typography -->
+    <section>
+      <h2>Typography</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3 class="mb-4">Sizes</h3>
+          <p class="text-sm"><code>.text-sm</code>: The quick brown fox jumps over the lazy dog.</p>
+          <p class="text-base"><code>.text-base</code>: The quick brown fox jumps over the lazy dog.</p>
+          <p class="text-lg"><code>.text-lg</code>: The quick brown fox jumps over the lazy dog.</p>
+          <p class="text-xl"><code>.text-xl</code>: The quick brown fox jumps over the lazy dog.</p>
+          <p class="text-2xl"><code>.text-2xl</code>: The quick brown fox jumps over the lazy dog.</p>
+        </div>
+        <div class="card">
+          <h3 class="mb-4">Weights & Colors</h3>
+          <p class="font-light"><code>.font-light</code>: Light text weight</p>
+          <p class="font-normal"><code>.font-normal</code>: Normal text weight</p>
+          <p class="font-medium"><code>.font-medium</code>: Medium text weight</p>
+          <p class="font-semibold"><code>.font-semibold</code>: Semibold text weight</p>
+          <p class="font-bold"><code>.font-bold</code>: Bold text weight</p>
+          <hr>
+          <p class="text-muted"><code>.text-muted</code>: Muted foreground color</p>
+          <p class="text-primary"><code>.text-primary</code>: Primary theme color</p>
+          <p class="text-secondary"><code>.text-secondary</code>: Secondary theme color</p>
+          <p class="text-destructive"><code>.text-destructive</code>: Destructive color</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Utilities -->
+    <section>
+      <h2>Misc Utilities</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3 class="mb-4">Shadows</h3>
+          <div class="p-4 mb-2 border rounded shadow-sm text-center"><code>.shadow-sm</code></div>
+          <div class="p-4 mb-2 border rounded shadow text-center"><code>.shadow</code></div>
+          <div class="p-4 mb-2 border rounded shadow-md text-center"><code>.shadow-md</code></div>
+          <div class="p-4 mb-2 border rounded shadow-lg text-center"><code>.shadow-lg</code></div>
+          <div class="p-4 mb-2 border rounded shadow-xl text-center"><code>.shadow-xl</code></div>
+        </div>
+        <div class="card">
+          <h3 class="mb-4">Rounded</h3>
+          <div class="p-4 mb-2 border rounded-none text-center"><code>.rounded-none</code></div>
+          <div class="p-4 mb-2 border rounded-sm text-center"><code>.rounded-sm</code></div>
+          <div class="p-4 mb-2 border rounded text-center"><code>.rounded</code></div>
+          <div class="p-4 mb-2 border rounded-full text-center"><code>.rounded-full</code></div>
+        </div>
+        <div class="card">
+          <h3 class="mb-4">Forms (Utils)</h3>
+          <div class="form-group mb-4">
+            <label>Name</label>
+            <input type="text" placeholder="John Doe">
+            <p class="help-text">Using <code>.form-group</code> and <code>.help-text</code></p>
+          </div>
+          <div class="form-group error">
+            <label>Email</label>
+            <input type="email" value="invalid-email">
+            <p class="error-text">Using <code>.form-group.error</code> and <code>.error-text</code></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h3>6. Animations (<code>animations.css</code>)</h3>
+      <div class="grid-4">
+        <div class="card animate animate-up">
+          <h4>Fade In Up</h4>
+          <p>The <code>.animate-up</code> class adds a subtle vertical entry.</p>
+        </div>
+        <div class="card animate animate-scale delay-1">
+          <h4>Scale In</h4>
+          <p>The <code>.animate-scale</code> class expands from 95% to 100%.</p>
+        </div>
+        <div class="card animate animate-bounce delay-2">
+          <h4>Bounce In</h4>
+          <p>The <code>.animate-bounce</code> class adds a playful entry.</p>
+        </div>
+        <div class="card animate animate-pulse delay-3">
+          <h4>Pulse</h4>
+          <p>The <code>.animate-pulse</code> class loops infinitely.</p>
+        </div>
+        <div class="card animate animate-spin">
+          <div style="font-size: 2rem; text-align: center;">⚙️</div>
+          <p class="text-center">Spinning loader</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const themeLink = document.createElement('link');
+    themeLink.rel = 'stylesheet';
+    themeLink.disabled = true;
+    document.head.appendChild(themeLink);
+
+    const themeSelect = document.getElementById('theme-select');
+    const fontSelect = document.getElementById('font-select');
+    
+    const savedTheme = localStorage.getItem('tinta-theme') || 'default';
+    const savedFont = localStorage.getItem('tinta-font') || 'default';
+    themeSelect.value = savedTheme;
+    fontSelect.value = savedFont;
+    
+    applyTheme(savedTheme);
+    applyFont(savedFont)
+    
+    function applyTheme(theme) {
+      const themeClasses = ['dark', 'ocean', 'mint', 'nord', 'sunset', 'cyberpunk', 'catppuccin', 'lavender', 'light'];
+      document.documentElement.classList.remove(...themeClasses);
+      
+      if (theme === 'default') {
+        document.documentElement.classList.add('light');
+        themeLink.disabled = true;
+        themeLink.href = '';
+      } else if (theme === 'mint' || theme === 'lavender') {
+        document.documentElement.classList.add(theme, 'light');
+        themeLink.disabled = false;
+        themeLink.href = `../styles/themes/${theme}.css`;
+      } else {
+        document.documentElement.classList.add(theme);
+        themeLink.disabled = false;
+        themeLink.href = `../styles/themes/${theme}.css`;
+      }
+      
+      localStorage.setItem('tinta-theme', theme);
+    }
+    
+    function applyFont(font) {
+      const fontClasses = ['font-inter', 'font-fira', 'font-poppins', 'font-space', 'font-outfit', 'font-raleway', 'font-ibm', 'font-atkinson', 'font-crimson'];
+      document.documentElement.classList.remove(...fontClasses);
+      if (font !== 'default') {
+        document.documentElement.classList.add(`font-${font}`);
+      }
+      localStorage.setItem('tinta-font', font);
+    }
+    
+    themeSelect.addEventListener('change', () => {
+      applyTheme(themeSelect.value);
+    });
+    
+    fontSelect.addEventListener('change', () => {
+      applyFont(fontSelect.value);
+    });
+  </script>
+</body>
+</html>
