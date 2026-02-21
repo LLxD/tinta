@@ -1,9 +1,40 @@
-/* Ocean theme with improved contrast */
+/* Ocean theme — Deep sea aesthetic with vibrant teal accents */
 
-:root.ocean {
+@import url("../core.css");
+
+:root, .ocean {
   --background: #0d1b2a;
   --foreground: #e0f2f7;
+  --card: #14213d;
+  --card-foreground: #e0f2f7;
+  --popover: #14213d;
+  --popover-foreground: #e0f2f7;
   --primary: #00a9ce;
+  --primary-foreground: #0d1b2a;
   --secondary: #005f7f;
+  --secondary-foreground: #e0f2f7;
+  --muted: #1b263b;
+  --muted-foreground: #778da9;
+  --accent: #00a9ce;
+  --accent-foreground: #e0f2f7;
+  --destructive: #e63946;
   --border: #1a4d5e;
+  --input: #1a4d5e;
+  --ring: #00a9ce;
+  --chart-1: #00a9ce;
+  --chart-2: #005f7f;
+  --chart-3: #e63946;
+  --chart-4: #48cae4;
+  --chart-5: #0077b6;
+  --sidebar: #0d1b2a;
+  --sidebar-foreground: #e0f2f7;
+  --sidebar-primary: #00a9ce;
+  --sidebar-primary-foreground: #0d1b2a;
+  --sidebar-accent: #005f7f;
+  --sidebar-accent-foreground: #e0f2f7;
+  --sidebar-border: #1a4d5e;
+
+  --font-sans: 'Poppins', sans-serif;
+  --radius: 0.5rem;
 }
+

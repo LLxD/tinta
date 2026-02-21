@@ -3,324 +3,450 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>tinta themes demo</title>
-  <link rel="stylesheet" href="styles/tinta.css">
+  <title>tinta — minimalist classless CSS</title>
+  <link id="tinta-theme" rel="stylesheet" href="styles/tinta.css">
   <link rel="stylesheet" href="styles/extras.css">
-  <!-- Google Fonts for theme-specific typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code:wght@400;600&family=Poppins:wght@400;500;600;700&family=Space+Grotesk:wght@400;600;700&family=Outfit:wght@400;500;600;700&family=Raleway:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&family=Atkinson+Hyperlegible:wght@400;700&family=Crimson+Text:wght@400;600&display=swap" rel="stylesheet">
-  <!-- theme files are dynamically loaded by JS -->
+  <style>
+    .docs-section { margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--border); }
+    .demo-box { padding: 1.5rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card); margin: 1rem 0; }
+    .code-block { background: var(--muted); padding: 1rem; border-radius: var(--radius); font-family: var(--font-mono); font-size: 0.875rem; overflow-x: auto; white-space: pre-wrap; }
+    nav.docs-nav { position: sticky; top: 0; background: var(--background); z-index: 10; padding: 1rem 0; border-bottom: 1px solid var(--border); margin-bottom: 2rem; }
+    .sidebar-layout { display: grid; grid-template-columns: 250px 1fr; gap: 2rem; }
+    @media (max-width: 768px) { .sidebar-layout { grid-template-columns: 1fr; } }
+  </style>
 </head>
 <body>
-  <header>
-    <div>
-      <h1><a href="index.html">tinta</a></h1>
-      <p>A minimalist, classless CSS collection</p>
-    </div>
-    
-    <nav>
-      <ul class="nav-links">
-        <li><a href="index.html" style="background-color: var(--primary); color: var(--primary-foreground);">Home</a></li>
-        <li><a href="examples/forms.html">Forms</a></li>
-        <li><a href="examples/utils.html">Utils</a></li>
-        <li><a href="examples/animations.html">Animations</a></li>
-      </ul>
-    </nav>
+  <tinta-header></tinta-header>
 
-    <div class="controls">
-      <div class="control-group">
-        <label for="theme-select">Theme</label>
-        <select id="theme-select">
-          <option value="default">Default (Zinc)</option>
-          <option value="ocean">Ocean (Blue)</option>
-          <option value="mint">Mint (Green)</option>
-          <option value="nord">Nord (Frost)</option>
-          <option value="sunset">Sunset (Orange)</option>
-          <option value="cyberpunk">Cyberpunk (Yellow)</option>
-          <option value="catppuccin">Catppuccin (Mocha)</option>
-          <option value="lavender">Lavender (Purple)</option>
-          <option value="dark">Dark (Modern)</option>
-        </select>
-      </div>
-      <div class="control-group">
-        <label for="font-select">Font</label>
-        <select id="font-select">
-          <option value="default">System Sans</option>
-          <option value="inter">Inter</option>
-          <option value="fira">Fira Code</option>
-          <option value="poppins">Poppins</option>
-          <option value="space">Space Grotesk</option>
-          <option value="outfit">Outfit</option>
-          <option value="raleway">Raleway</option>
-          <option value="ibm">IBM Plex Mono</option>
-          <option value="atkinson">Atkinson Hyperlegible</option>
-          <option value="crimson">Crimson Text</option>
-        </select>
-      </div>
-    </div>
-  </header>
+  <main class="container">
 
-  <main class="animate animate-up">
-    <p>Use the drop‑downs above to switch between available themes and fonts.</p>
 
-    <section id="content">
-      <!-- Typography -->
-      <h2>Typography</h2>
-      <h3>Heading Level 3</h3>
-      <h4>Heading Level 4</h4>
-      <h5>Heading Level 5</h5>
-      <h6>Heading Level 6</h6>
-      <p>This is a paragraph with <strong>bold text</strong>, <em>italic text</em>, <mark>highlighted text</mark>, <code>inline code</code>, <small>small text</small>, and <u>underlined text</u>.</p>
-      <p>You can also use <sub>subscripts</sub> and <sup>superscripts</sup> for scientific notation.</p>
-
-      <!-- Text Content -->
-      <blockquote>
-        "Design is not just what it looks like and feels like. Design is how it works." — Steve Jobs
-      </blockquote>
-
-      <!-- Code Block -->
-      <h3>Code Block</h3>
-      <pre><code>function greet(name) {
-  console.log(`Hello, ${name}!`);
-  return true;
-}</code></pre>
-
-      <!-- Lists -->
-      <h3>Lists</h3>
-      <h4>Unordered List</h4>
-      <ul>
-        <li>First item</li>
-        <li>Second item with <a href="#">a link</a></li>
-        <li>Third item</li>
-      </ul>
-
-      <h4>Ordered List</h4>
-      <ol>
-        <li>First step</li>
-        <li>Second step</li>
-        <li>Third step</li>
-      </ol>
-
-      <h4>Definition List</h4>
-      <dl>
-        <dt>HTML</dt>
-        <dd>HyperText Markup Language</dd>
-        <dt>CSS</dt>
-        <dd>Cascading Style Sheets</dd>
-        <dt>JS</dt>
-        <dd>JavaScript</dd>
-      </dl>
-
-      <!-- Separators -->
-      <hr>
-
-      <!-- Forms & Inputs -->
-      <h3>Form Elements</h3>
+    <section id="getting-started">
+      <h2>Getting Started</h2>
+      <p><strong>tinta</strong> is a classless CSS framework with optional utility classes. Semantic HTML elements style automatically with beautiful defaults.</p>
       
-      <fieldset>
-        <legend>Text Inputs</legend>
-        <div>
-          <label for="text-input">Text Input:</label>
-          <input id="text-input" type="text" placeholder="Enter text...">
-        </div>
-        <div>
-          <label for="email-input">Email:</label>
-          <input id="email-input" type="email" placeholder="you@example.com">
-        </div>
-        <div>
-          <label for="password-input">Password:</label>
-          <input id="password-input" type="password" placeholder="••••••••">
-        </div>
-        <div>
-          <label for="search-input">Search:</label>
-          <input id="search-input" type="search" placeholder="Search...">
-        </div>
-        <div>
-          <label for="number-input">Number:</label>
-          <input id="number-input" type="number" placeholder="0" min="0" max="100">
-        </div>
-        <div>
-          <label for="file-input">File Upload:</label>
-          <input id="file-input" type="file">
-        </div>
-        <div>
-          <label for="readonly-input">Read-only:</label>
-          <input id="readonly-input" type="text" value="Cannot edit" readonly>
-        </div>
-        <div>
-          <label for="disabled-input">Disabled:</label>
-          <input id="disabled-input" type="text" value="Disabled" disabled>
-        </div>
-      </fieldset>
+      <h3>Installation via CDN (jsDelivr)</h3>
+      <p>The fastest way to get started. No build tools needed.</p>
+      
+      <h4 style="margin-top: 1.5rem;">Option 1: Default Theme (Recommended)</h4>
+      <p>Get core styles with the default Zinc theme (includes auto dark mode):</p>
+      <div class="code-block">
+        &lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/LLxD/tinta@main/styles/tinta.css"&gt;
+      </div>
 
-      <fieldset>
-        <legend>Textarea & Select</legend>
-        <div>
-          <label for="textarea">Textarea:</label>
-          <textarea id="textarea" placeholder="Enter multiple lines of text..."></textarea>
-        </div>
-        <div>
-          <label for="select">Dropdown Select:</label>
-          <select id="select">
-            <option>Choose an option...</option>
-            <option>Option 1</option>
-            <option>Option 2</option>
-            <option>Option 3</option>
-          </select>
-        </div>
-      </fieldset>
+      <h4>Option 2: Specific Theme</h4>
+      <p>Import a theme directly. It automatically includes core styles:</p>
+      <div class="code-block">
+        &lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/LLxD/tinta@main/styles/themes/ocean.css"&gt;
+      </div>
+      <p><small>Available themes: <code>cyberpunk</code>, <code>nord</code>, <code>sunset</code>, <code>catppuccin</code>, <code>lavender</code>, <code>mint</code>, <code>dark</code></small></p>
 
-      <fieldset>
-        <legend>Checkboxes</legend>
-        <div>
-          <input id="checkbox-1" type="checkbox">
-          <label for="checkbox-1">Checkbox option 1</label>
-        </div>
-        <div>
-          <input id="checkbox-2" type="checkbox" checked>
-          <label for="checkbox-2">Checkbox option 2 (checked)</label>
-        </div>
-        <div>
-          <input id="checkbox-3" type="checkbox" disabled>
-          <label for="checkbox-3">Checkbox option 3 (disabled)</label>
-        </div>
-      </fieldset>
-
-      <fieldset>
-        <legend>Radio Buttons</legend>
-        <div>
-          <input id="radio-1" type="radio" name="radio-group">
-          <label for="radio-1">Option A</label>
-        </div>
-        <div>
-          <input id="radio-2" type="radio" name="radio-group" checked>
-          <label for="radio-2">Option B (selected)</label>
-        </div>
-        <div>
-          <input id="radio-3" type="radio" name="radio-group" disabled>
-          <label for="radio-3">Option C (disabled)</label>
-        </div>
-      </fieldset>
-
-      <fieldset>
-        <legend>Buttons</legend>
-        <button>Default Button</button>
-        <button type="submit">Submit Button</button>
-        <button type="reset">Reset Button</button>
-        <button type="button" disabled>Disabled Button</button>
-      </fieldset>
-
-      <!-- Table -->
-      <h3>Table</h3>
-      <table>
-        <thead>
-          <tr>
-            <th>Header 1</th>
-            <th>Header 2</th>
-            <th>Header 3</th>
-            <th>Header 4</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Cell 1</td>
-            <td>Cell 2</td>
-            <td>Cell 3</td>
-            <td>Cell 4</td>
-          </tr>
-          <tr>
-            <td>Row 2, Cell 1</td>
-            <td>Row 2, Cell 2</td>
-            <td>Row 2, Cell 3</td>
-            <td>Row 2, Cell 4</td>
-          </tr>
-          <tr>
-            <td>Row 3, Cell 1</td>
-            <td>Row 3, Cell 2</td>
-            <td>Row 3, Cell 3</td>
-            <td>Row 3, Cell 4</td>
-          </tr>
-        </tbody>
-      </table>
-
-      <!-- Links -->
-      <h3>Links</h3>
-      <p>
-        <a href="#">Regular link</a>,
-        <a href="#">visited link</a>,
-        <a href="#">hover over me</a>
-      </p>
-
-      <!-- Horizontal Rule -->
-      <hr>
-
-      <p><small>End of demo section</small></p>
+      <h4>Option 3: Add Utilities & Components</h4>
+      <p>Include the extras bundle for class-based utilities (cards, buttons, grids, animations):</p>
+      <div class="code-block">
+        &lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/LLxD/tinta@main/styles/extras.css"&gt;
+      </div>
     </section>
-  </main>
 
+    <section id="quick-examples" class="docs-section">
+      <h2>Quick Examples</h2>
+      
+      <h3>Minimal Setup</h3>
+      <p>Just semantic HTML, styled automatically:</p>
+      <div class="demo-box">
+        <h1>Hello Tinta</h1>
+        <p>Semantic HTML, beautiful by default.</p>
+      </div>
+      <div class="code-block">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/LLxD/tinta@main/styles/tinta.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;main class="container"&gt;
+    &lt;h1&gt;Hello Tinta&lt;/h1&gt;
+    &lt;p&gt;Semantic HTML, beautiful by default.&lt;/p&gt;
+  &lt;/main&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+      </div>
+
+      <h3>Full Featured Setup</h3>
+      <p>With utilities, components, and animations:</p>
+      <div class="demo-box">
+        <h2>Welcome</h2>
+        <div class="grid grid-3">
+          <div class="card animate-up">
+            <h3>Feature</h3>
+            <p>Description here</p>
+            <button class="btn btn-primary">Action</button>
+          </div>
+          <div class="card animate-up">
+            <h3>Feature</h3>
+            <p>Description here</p>
+            <button class="btn btn-primary">Action</button>
+          </div>
+          <div class="card animate-up">
+            <h3>Feature</h3>
+            <p>Description here</p>
+            <button class="btn btn-primary">Action</button>
+          </div>
+        </div>
+      </div>
+      <div class="code-block">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/LLxD/tinta@main/styles/themes/ocean.css"&gt;
+  &lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/LLxD/tinta@main/styles/extras.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;main class="container"&gt;
+    &lt;h1&gt;Welcome&lt;/h1&gt;
+    &lt;div class="grid grid-3"&gt;
+      &lt;div class="card animate-up"&gt;
+        &lt;h3&gt;Feature&lt;/h3&gt;
+        &lt;p&gt;Description here&lt;/p&gt;
+        &lt;button class="btn btn-primary"&gt;Action&lt;/button&gt;
+      &lt;/div&gt;
+      &lt;!-- More cards --&gt;
+    &lt;/div&gt;
+  &lt;/main&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+      </div>
+    </section>
+
+    <section id="framework-integration" class="docs-section">
+      <h2>Framework Integration</h2>
+      
+      <h3>React / Vue / Svelte</h3>
+      <p>Import in your main template:</p>
+      <div class="code-block">
+&lt;!-- In index.html or main.html --&gt;
+&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/LLxD/tinta@main/styles/themes/cyberpunk.css"&gt;
+&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/LLxD/tinta@main/styles/extras.css"&gt;
+&lt;div id="app"&gt;&lt;/div&gt;
+      </div>
+
+      <h3>Next.js / Nuxt</h3>
+      <p>Add to your layout component:</p>
+      <div class="code-block">
+import 'https://cdn.jsdelivr.net/gh/LLxD/tinta@main/styles/tinta.css'
+import 'https://cdn.jsdelivr.net/gh/LLxD/tinta@main/styles/extras.css'
+      </div>
+
+      <h3>Custom CSS Override</h3>
+      <p>Customize theme colors and styles:</p>
+      <div class="code-block">
+&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/LLxD/tinta@main/styles/tinta.css"&gt;
+&lt;style&gt;
+  :root {
+    --primary: #007bff;
+    --background: #ffffff;
+    --text: #000000;
+  }
+&lt;/style&gt;
+      </div>
+    </section>
+
+    <section id="themes" class="docs-section">
+      <h2>🎨 Themes & Customization</h2>
+      <p>All themes are self-contained and work standalone. Choose one and get beautiful styling immediately.</p>
+      
+      <h3>Available Themes</h3>
+      <div class="grid grid-3">
+        <div class="card">
+          <h4>Zinc (Default)</h4>
+          <p>Standard shadcn-like look with automatic light/dark detection.</p>
+        </div>
+        <div class="card">
+          <h4>Ocean</h4>
+          <p>Deep sea aesthetic with vibrant teal accents.</p>
+        </div>
+        <div class="card">
+          <h4>Cyberpunk</h4>
+          <p>High-contrast neon futuristic design.</p>
+        </div>
+        <div class="card">
+          <h4>Nord</h4>
+          <p>Arctic, north-bluish calm palette.</p>
+        </div>
+        <div class="card">
+          <h4>Sunset</h4>
+          <p>Warm oranges and deep purples.</p>
+        </div>
+        <div class="card">
+          <h4>Catppuccin</h4>
+          <p>Cozy, pastel-inspired mocha theme.</p>
+        </div>
+      </div>
+
+      <h3>Dark Mode Management</h3>
+      <p>Control how dark mode behaves with simple class additions:</p>
+      <ul>
+        <li><code>&lt;html class="dark"&gt;</code> — Force dark mode</li>
+        <li><code>&lt;html class="light"&gt;</code> — Force light mode</li>
+        <li>No class — Auto-detect system preference (default)</li>
+      </ul>
+
+      <h3>Customize Colors</h3>
+      <p>Override CSS variables to customize theme colors:</p>
+      <div class="code-block">
+&lt;style&gt;
+  :root {
+    --primary: #007bff;
+    --background: #ffffff;
+    --text: #000000;
+    --border: #e0e0e0;
+    --card: #f5f5f5;
+  }
+&lt;/style&gt;
+      </div>
+    </section>
+
+    <section id="components" class="docs-section">
+      <h2>🧩 Components & Elements</h2>
+      <p>Native HTML elements auto-style beautifully. Class-based components offer additional flexibility (available in <code>extras.css</code>).</p>
+      
+      <h3>Semantic Elements (Auto-Styled)</h3>
+      <div class="demo-box">
+        <h1>Heading 1</h1>
+        <h2>Heading 2</h2>
+        <h3>Heading 3</h3>
+        <p>This is a paragraph with <strong>bold</strong>, <em>italic</em>, and <code>inline code</code>.</p>
+        <blockquote>This is a blockquote. It's styled automatically with semantic meaning.</blockquote>
+      </div>
+
+      <h3>Button Variants</h3>
+      <div class="demo-box">
+        <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+          <button class="btn">Default</button>
+          <button class="btn btn-primary">Primary</button>
+          <button class="btn btn-outline">Outline</button>
+          <button class="btn btn-ghost">Ghost</button>
+          <button class="btn btn-success">Success</button>
+          <button class="btn btn-danger">Danger</button>
+        </div>
+      </div>
+      <div class="code-block">
+&lt;button class="btn btn-primary"&gt;Click me&lt;/button&gt;
+&lt;button class="btn btn-outline"&gt;Outline&lt;/button&gt;
+&lt;button class="btn btn-danger"&gt;Danger&lt;/button&gt;
+      </div>
+
+      <h3>Cards</h3>
+      <div class="demo-box">
+        <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem;">
+          <div class="card">
+            <div class="card-header">
+              <h4 class="card-title">Card Title</h4>
+              <p class="card-description">Subtitle or description</p>
+            </div>
+            <div class="card-content">
+              <p>Main content goes here.</p>
+            </div>
+            <div class="card-footer">
+              <button class="btn btn-primary btn-sm">Action</button>
+            </div>
+          </div>
+          <div class="card animate-up">
+            <h4>Animated Card</h4>
+            <p>Add the <code>animate-up</code> class for a subtle entrance effect.</p>
+          </div>
+        </div>
+      </div>
+
+      <h3>Forms</h3>
+      <div class="demo-box">
+        <div class="form-card">
+          <h4>Contact Form</h4>
+          <form>
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" placeholder="John Doe">
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="john@example.com">
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="topic">Topic</label>
+                <select id="topic">
+                  <option>General</option>
+                  <option>Feedback</option>
+                  <option>Bug Report</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="priority">Priority</label>
+                <select id="priority">
+                  <option>Low</option>
+                  <option>Medium</option>
+                  <option>High</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" placeholder="Your message..."></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Send Message</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="utilities" class="docs-section">
+      <h2>⚙️ Utilities & Layout</h2>
+      <p>Class-based helpers for layout, spacing, typography, and animations from <code>extras.css</code>.</p>
+      
+      <h3>Container & Grid Layout</h3>
+      <div class="demo-box">
+        <p><em>Responsive grid that adapts to screen size:</em></p>
+        <div class="grid grid-3">
+          <div class="card">
+            <h4>Column 1</h4>
+            <p>3-column on desktop</p>
+          </div>
+          <div class="card">
+            <h4>Column 2</h4>
+            <p>2-column on tablet</p>
+          </div>
+          <div class="card">
+            <h4>Column 3</h4>
+            <p>1-column on mobile</p>
+          </div>
+        </div>
+      </div>
+      <div class="code-block">
+&lt;div class="grid grid-3"&gt;
+  &lt;div class="card"&gt;Item 1&lt;/div&gt;
+  &lt;div class="card"&gt;Item 2&lt;/div&gt;
+  &lt;div class="card"&gt;Item 3&lt;/div&gt;
+&lt;/div&gt;
+      </div>
+
+      <h3>Animation Classes</h3>
+      <p>Add smooth entrance and loop animations:</p>
+      <div class="demo-box">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem;">
+          <div class="card animate-up">
+            <h4>Fade Up</h4>
+            <p class="text-sm">Subtle entrance effect</p>
+          </div>
+          <div class="card animate-loop" style="animation-duration: 3s;">
+            <h4>Loop</h4>
+            <p class="text-sm">Continuous animation</p>
+          </div>
+          <div class="card animate-fade">
+            <h4>Fade</h4>
+            <p class="text-sm">Smooth fade in</p>
+          </div>
+        </div>
+      </div>
+      <div class="code-block">
+&lt;div class="card animate-up"&gt;Fades in with a slide&lt;/div&gt;
+&lt;div class="card animate-loop"&gt;Loops continuously&lt;/div&gt;
+&lt;div class="card animate-fade"&gt;Fades in smoothly&lt;/div&gt;
+      </div>
+
+      <h3>Typography Utilities</h3>
+      <div class="demo-box">
+        <div class="grid grid-2">
+          <div>
+            <p class="text-sm">Small text (.text-sm)</p>
+            <p class="text-center">Center aligned (.text-center)</p>
+            <p style="font-weight: bold;">Bold text (font-weight: bold)</p>
+          </div>
+          <div>
+            <code>.font-mono</code> for monospace
+            <p class="text-muted">Muted text (.text-muted)</p>
+            <p style="text-transform: uppercase;">Uppercase (text-transform)</p>
+          </div>
+        </div>
+      </div>
+
+      <h3>Spacing & Sizing</h3>
+      <p>Use <code>.container</code> for max-width constraints and padding:</p>
+      <div class="code-block">
+&lt;main class="container"&gt;
+  &lt;!-- Content automatically centered with proper max-width --&gt;
+&lt;/main&gt;
+      </div>
+    </section>
+
+    <section id="customization" class="docs-section">
+      <h2>🎨 Advanced Customization</h2>
+      
+      <h3>Override CSS Variables</h3>
+      <p>Complete list of customizable CSS variables:</p>
+      <div class="code-block">
+:root {
+  /* Colors */
+  --primary: #3b82f6;
+  --background: #ffffff;
+  --foreground: #000000;
+  --border: #e5e7eb;
+  --card: #f9fafb;
+  --muted: #f3f4f6;
+  
+  /* Typography */
+  --font-mono: 'Fira Code', monospace;
+  --font-serif: 'Georgia', serif;
+  
+  /* Spacing */
+  --radius: 0.5rem;
+  
+  /* For Dark Mode */
+  @media (prefers-color-scheme: dark) {
+    --background: #0f172a;
+    --foreground: #f1f5f9;
+  }
+}
+      </div>
+
+      <h3>Create a Custom Theme</h3>
+      <p>Save your custom theme in a separate file:</p>
+      <div class="code-block">
+&lt;!-- custom-theme.css --&gt;
+:root {
+  --primary: #ff6b6b;
+  --background: #fff5f5;
+  --text: #2c2c2c;
+  --border: #ffe0e0;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary: #ff8d8d;
+    --background: #1a0a0a;
+    --text: #ffcccc;
+  }
+}
+      </div>
+    </section>
+
+  <script src="scripts/tinta-header.js"></script>
+  <script src="scripts/tinta-footer.js"></script>
   <script>
-    // dynamically load theme stylesheet instead of using JS imports,
-    // which are not needed for a simple demo page and won't work in
-    // GitHub Pages.
-    const themeLink = document.createElement('link');
-    themeLink.rel = 'stylesheet';
-    themeLink.disabled = true; // default theme uses only tinta.css
-    document.head.appendChild(themeLink);
-
-    const themeSelect = document.getElementById('theme-select');
-    const fontSelect = document.getElementById('font-select');
-    
-    // Read from localStorage, default to 'default' if not set
-    const savedTheme = localStorage.getItem('tinta-theme') || 'default';
-    const savedFont = localStorage.getItem('tinta-font') || 'default';
-    themeSelect.value = savedTheme;
-    fontSelect.value = savedFont;
-    
-    // Apply theme and font on load
-    applyTheme(savedTheme);
-    applyFont(savedFont)
-    
-    function applyTheme(theme) {
-      const themeClasses = ['dark', 'ocean', 'mint', 'nord', 'sunset', 'cyberpunk', 'catppuccin', 'lavender', 'light'];
-      document.documentElement.classList.remove(...themeClasses);
-      
-      if (theme === 'default') {
-        // Add .light class to prevent system dark mode from overriding
-        document.documentElement.classList.add('light');
-        themeLink.disabled = true;
-        themeLink.href = '';
-      } else if (theme === 'mint' || theme === 'lavender') {
-        // Light themes - add .light class to prevent dark mode media query
-        document.documentElement.classList.add(theme, 'light');
-        themeLink.disabled = false;
-        themeLink.href = `styles/themes/${theme}.css`;
-      } else {
-        // Dark themes
-        document.documentElement.classList.add(theme);
-        themeLink.disabled = false;
-        themeLink.href = `styles/themes/${theme}.css`;
-      }
-      
-      localStorage.setItem('tinta-theme', theme);
-    }
-    
-    function applyFont(font) {
-      const fontClasses = ['font-inter', 'font-fira', 'font-poppins', 'font-space', 'font-outfit', 'font-raleway', 'font-ibm', 'font-atkinson', 'font-crimson'];
-      document.documentElement.classList.remove(...fontClasses);
-      if (font !== 'default') {
-        document.documentElement.classList.add(`font-${font}`);
-      }
-      localStorage.setItem('tinta-font', font);
-    }
-    
-    themeSelect.addEventListener('change', () => {
-      applyTheme(themeSelect.value);
-    });
-    
-    fontSelect.addEventListener('change', () => {
-      applyFont(fontSelect.value);
+    // Handle smooth anchor scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
     });
   </script>
+
 </body>
 </html>

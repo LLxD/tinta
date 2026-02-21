@@ -1,8 +1,8 @@
-/* Sunset theme — Warm, vibrant gradient-inspired palette
-   Modern theme with warm oranges, corals, and deep purples for a sunset aesthetic.
-*/
+/* Sunset theme — Warm, vibrant gradient-inspired palette */
 
-:root.sunset {
+@import url("../core.css");
+
+:root, .sunset {
   --background: rgb(18 14 28);
   --foreground: rgb(245 240 245);
   --card: rgb(40 32 55);
@@ -33,4 +33,8 @@
   --sidebar-accent: rgb(148 83 149);
   --sidebar-accent-foreground: rgb(245 240 245);
   --sidebar-border: rgb(90 70 110);
+
+  --font-sans: 'Raleway', sans-serif;
+  --radius: 1.25rem;
 }
+

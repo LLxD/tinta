@@ -1,17 +1,12 @@
-/* Typography Utilities & Theme Font Overrides */
-
-/* Theme-specific font variable overrides */
-.dark { --font-sans: 'Fira Code', monospace; }
-.ocean { --font-sans: 'Poppins', sans-serif; }
-.mint { --font-sans: 'Space Grotesk', sans-serif; }
-.nord { --font-sans: 'Outfit', sans-serif; }
-.sunset { --font-sans: 'Raleway', sans-serif; }
-.cyberpunk { --font-sans: 'IBM Plex Mono', monospace; }
-.catppuccin { --font-sans: 'Atkinson Hyperlegible', sans-serif; }
-.lavender { --font-sans: 'Crimson Text', serif; }
+/* Typography Utilities */
 
 /* Font utility classes */
+.font-sans { font-family: var(--font-sans); }
+.font-serif { font-family: var(--font-serif); }
+.font-mono { font-family: var(--font-mono); }
+
 .font-inter { --font-sans: 'Inter', sans-serif; }
+
 .font-fira { --font-sans: 'Fira Code', monospace; }
 .font-poppins { --font-sans: 'Poppins', sans-serif; }
 .font-space { --font-sans: 'Space Grotesk', sans-serif; }

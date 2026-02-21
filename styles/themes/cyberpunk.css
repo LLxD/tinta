@@ -1,8 +1,8 @@
-/* Cyberpunk theme — Bold, futuristic, and electric
-   High-contrast neon colors inspired by cyberpunk aesthetics with dark background.
-*/
+/* Cyberpunk theme — Bold, futuristic, and electric */
 
-:root.cyberpunk {
+@import url("../core.css");
+
+:root, .cyberpunk {
   --background: rgb(13 0 26);
   --foreground: rgb(240 244 255);
   --card: rgb(20 5 40);
@@ -33,4 +33,8 @@
   --sidebar-accent: rgb(255 0 150);
   --sidebar-accent-foreground: rgb(240 244 255);
   --sidebar-border: rgb(88 38 128);
+
+  --font-sans: 'IBM Plex Mono', monospace;
+  --radius: 0px;
 }
+

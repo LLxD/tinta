@@ -1,8 +1,8 @@
-/* Mint theme — Fresh, clean, and modern
-   Cool minimalist aesthetic with mint greens and soft teals on a light background.
-*/
+/* Mint theme — Fresh, clean, and modern */
 
-:root.mint {
+@import url("../core.css");
+
+:root, .mint {
   --background: rgb(248 255 251);
   --foreground: rgb(10 35 30);
   --card: rgb(240 250 247);
@@ -33,4 +33,8 @@
   --sidebar-accent: rgb(6 182 212);
   --sidebar-accent-foreground: rgb(10 35 30);
   --sidebar-border: rgb(204 251 241);
+
+  --font-sans: 'Space Grotesk', sans-serif;
+  --radius: 1rem;
 }
+

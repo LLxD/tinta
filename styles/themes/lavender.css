@@ -1,8 +1,8 @@
-/* Lavender theme — Soft, elegant, and dreamy
-   Sophisticated light theme with lavender, soft purples, and cool tones.
-*/
+/* Lavender theme — Soft, elegant, and dreamy */
 
-:root.lavender {
+@import url("../core.css");
+
+:root, .lavender {
   --background: rgb(250 248 255);
   --foreground: rgb(55 40 80);
   --card: rgb(245 240 255);
@@ -33,4 +33,8 @@
   --sidebar-accent: rgb(168 85 247);
   --sidebar-accent-foreground: rgb(250 248 255);
   --sidebar-border: rgb(221 205 240);
+  
+  --font-serif: 'Crimson Text', serif;
+  --font-sans: 'Inter', sans-serif;
 }
+

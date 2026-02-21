@@ -4,60 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>tinta utils demo</title>
-  <link rel="stylesheet" href="../styles/tinta.css">
+  <link id="tinta-theme" rel="stylesheet" href="../styles/tinta.css">
   <link rel="stylesheet" href="../styles/extras.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code:wght@400;600&family=Poppins:wght@400;500;600;700&family=Space+Grotesk:wght@400;600;700&family=Outfit:wght@400;500;600;700&family=Raleway:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&family=Atkinson+Hyperlegible:wght@400;700&family=Crimson+Text:wght@400;600&display=swap" rel="stylesheet">
 </head>
-<body class="light">
-  <header>
-    <div>
-      <h1><a href="../index.html">tinta utils</a></h1>
-      <p>Showcase of <code>utils.css</code> classes</p>
-    </div>
-    
-    <nav>
-      <ul class="nav-links">
-        <li><a href="../index.html">Home</a></li>
-        <li><a href="forms.html">Forms</a></li>
-        <li><a href="utils.html" style="background-color: var(--primary); color: var(--primary-foreground);">Utils</a></li>
-        <li><a href="animations.html">Animations</a></li>
-      </ul>
-    </nav>
-
-    <div class="controls">
-      <div class="control-group">
-        <label for="theme-select">Theme</label>
-        <select id="theme-select">
-          <option value="default">Default (Zinc)</option>
-          <option value="ocean">Ocean (Blue)</option>
-          <option value="mint">Mint (Green)</option>
-          <option value="nord">Nord (Frost)</option>
-          <option value="sunset">Sunset (Orange)</option>
-          <option value="cyberpunk">Cyberpunk (Yellow)</option>
-          <option value="catppuccin">Catppuccin (Mocha)</option>
-          <option value="lavender">Lavender (Purple)</option>
-          <option value="dark">Dark (Modern)</option>
-        </select>
-      </div>
-      <div class="control-group">
-        <label for="font-select">Font</label>
-        <select id="font-select">
-          <option value="default">System Sans</option>
-          <option value="inter">Inter</option>
-          <option value="fira">Fira Code</option>
-          <option value="poppins">Poppins</option>
-          <option value="space">Space Grotesk</option>
-          <option value="outfit">Outfit</option>
-          <option value="raleway">Raleway</option>
-          <option value="ibm">IBM Plex Mono</option>
-          <option value="atkinson">Atkinson Hyperlegible</option>
-          <option value="crimson">Crimson Text</option>
-        </select>
-      </div>
-    </div>
-  </header>
+<body>
+  <tinta-header path-prefix="../" title="tinta utils" subtitle="Showcase of <code>utils.css</code> classes"></tinta-header>
 
   <main class="container">
     <!-- Containers -->
@@ -226,88 +180,11 @@
         </div>
       </div>
     </section>
-
-    <section>
-      <h3>6. Animations (<code>animations.css</code>)</h3>
-      <div class="grid-4">
-        <div class="card animate animate-up">
-          <h4>Fade In Up</h4>
-          <p>The <code>.animate-up</code> class adds a subtle vertical entry.</p>
-        </div>
-        <div class="card animate animate-scale delay-1">
-          <h4>Scale In</h4>
-          <p>The <code>.animate-scale</code> class expands from 95% to 100%.</p>
-        </div>
-        <div class="card animate animate-bounce delay-2">
-          <h4>Bounce In</h4>
-          <p>The <code>.animate-bounce</code> class adds a playful entry.</p>
-        </div>
-        <div class="card animate animate-pulse delay-3">
-          <h4>Pulse</h4>
-          <p>The <code>.animate-pulse</code> class loops infinitely.</p>
-        </div>
-        <div class="card animate animate-spin">
-          <div style="font-size: 2rem; text-align: center;">⚙️</div>
-          <p class="text-center">Spinning loader</p>
-        </div>
-      </div>
-    </section>
   </main>
 
-  <script>
-    const themeLink = document.createElement('link');
-    themeLink.rel = 'stylesheet';
-    themeLink.disabled = true;
-    document.head.appendChild(themeLink);
+  <tinta-footer path-prefix="../"></tinta-footer>
 
-    const themeSelect = document.getElementById('theme-select');
-    const fontSelect = document.getElementById('font-select');
-    
-    const savedTheme = localStorage.getItem('tinta-theme') || 'default';
-    const savedFont = localStorage.getItem('tinta-font') || 'default';
-    themeSelect.value = savedTheme;
-    fontSelect.value = savedFont;
-    
-    applyTheme(savedTheme);
-    applyFont(savedFont)
-    
-    function applyTheme(theme) {
-      const themeClasses = ['dark', 'ocean', 'mint', 'nord', 'sunset', 'cyberpunk', 'catppuccin', 'lavender', 'light'];
-      document.documentElement.classList.remove(...themeClasses);
-      
-      if (theme === 'default') {
-        document.documentElement.classList.add('light');
-        themeLink.disabled = true;
-        themeLink.href = '';
-      } else if (theme === 'mint' || theme === 'lavender') {
-        document.documentElement.classList.add(theme, 'light');
-        themeLink.disabled = false;
-        themeLink.href = `../styles/themes/${theme}.css`;
-      } else {
-        document.documentElement.classList.add(theme);
-        themeLink.disabled = false;
-        themeLink.href = `../styles/themes/${theme}.css`;
-      }
-      
-      localStorage.setItem('tinta-theme', theme);
-    }
-    
-    function applyFont(font) {
-      const fontClasses = ['font-inter', 'font-fira', 'font-poppins', 'font-space', 'font-outfit', 'font-raleway', 'font-ibm', 'font-atkinson', 'font-crimson'];
-      document.documentElement.classList.remove(...fontClasses);
-      if (font !== 'default') {
-        document.documentElement.classList.add(`font-${font}`);
-      }
-      localStorage.setItem('tinta-font', font);
-    }
-    
-    themeSelect.addEventListener('change', () => {
-      applyTheme(themeSelect.value);
-    });
-    
-    fontSelect.addEventListener('change', () => {
-      applyFont(fontSelect.value);
-    });
-  </script>
+  <script src="../scripts/tinta-header.js"></script>
+  <script src="../scripts/tinta-footer.js"></script>
 </body>
 </html>
